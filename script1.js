@@ -144,6 +144,90 @@ correct: "1",
 image: ''
 },
     
+25: {
+text: "How can computer networks be categorized?",
+options: ["By their size", "By their color", "By the operating system used", "By the brand of computers"],
+correct: "1",
+image: ''
+},
+26: {
+text: "Which of the following is a Local Area Network (LAN)?",
+options: ["A group of computers connected in a building or office", "Computers in different countries connected via satellite", "Devices connected within 10 meters", "A network connecting multiple cities"],
+correct: "1",
+image: ''
+},
+27: {
+text: "What is the main advantage of LAN?",
+options: ["Fast data transfer and low cost", "Works without electricity", "Covers large geographical area", "Does not require cables"],
+correct: "1",
+image: ''
+},
+28: {
+text: "Personal Area Network (PAN) typically covers what range?",
+options: ["10 meters or 30 feet", "1 kilometer", "100 kilometers", "Across countries"],
+correct: "1",
+image: ''
+},
+29: {
+text: "Who is credited with introducing the idea of Personal Area Network?",
+options: ["Thomas Zimmerman", "Bill Gates", "Steve Jobs", "Tim Berners-Lee"],
+correct: "1",
+image: ''
+},
+30: {
+text: "Which devices are used to develop a Personal Area Network?",
+options: ["Laptop, mobile phones, media players, PlayStation", "Mainframe computers only", "Printers and scanners only", "Routers and switches only"],
+correct: "1",
+image: ''
+},
+31: {
+text: "Which of the following is a wireless Personal Area Network?",
+options: ["WiFi or Bluetooth connections", "USB connections", "Fibre optic cables", "Coaxial cables"],
+correct: "1",
+image: ''
+},
+32: {
+text: "What is a Metropolitan Area Network (MAN)?",
+options: ["A network connecting multiple LANs over a city or large area", "A network within a single room", "A network using only wireless signals", "A network connecting personal devices only"],
+correct: "1",
+image: ''
+},
+33: {
+text: "Which of the following is an example of a Wide Area Network (WAN)?",
+options: ["Internet", "LAN in an office", "Bluetooth network", "USB connected devices"],
+correct: "1",
+image: ''
+},
+34: {
+text: "What is an internetwork?",
+options: ["Two or more networks connected using devices and a local addressing scheme", "A single LAN in one office", "A wireless PAN", "A type of internet browser"],
+correct: "1",
+image: ''
+},
+35: {
+text: "Which protocol is used in internetworking?",
+options: ["Internet Protocol (IP)", "HTTP only", "FTP only", "SMTP only"],
+correct: "1",
+image: ''
+},
+36: {
+text: "Which reference model is used for internetworking?",
+options: ["OSI (Open System Interconnection)", "TCP only", "IP only", "LAN model"],
+correct: "1",
+image: ''
+},
+37: {
+text: "What is an extranet?",
+options: ["A communication network based on internet protocols for external users", "A network inside a single office", "A personal Bluetooth network", "A wireless LAN only"],
+correct: "1",
+image: ''
+},
+38: {
+text: "What is an intranet?",
+options: ["A private network based on internet protocols for internal users", "The public internet", "A personal area network", "A mobile network"],
+correct: "1",
+image: ''
+}
 
 
 };
