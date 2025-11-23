@@ -96,8 +96,64 @@ image: ""
 24: {
 text: "E-commerce uses computer networks to conduct business over the internet. For example, Amazon.com conducts its business online.",
 image: ""
+},
+    
+25: {
+text: "A computer network can be categorized by their size. The main types are LAN, PAN, MAN, and WAN.",
+image: ""
+},
+26: {
+text: "Local Area Network (LAN) is a group of computers connected in a small area such as a building or office.",
+image: ""
+},
+27: {
+text: "LAN is less costly as it is built with inexpensive hardware and transfers data at an extremely fast rate.",
+image: ""
+},
+28: {
+text: "Personal Area Network (PAN) typically covers an area of 10 meters or 30 feet.",
+image: ""
+},
+29: {
+text: "Thomas Zimmerman was the first research scientist to bring the idea of the Personal Area Network.",
+image: ""
+},
+30: {
+text: "Personal Area Network is developed using devices like laptops, mobile phones, media players, and PlayStation.",
+image: ""
+},
+31: {
+text: "Wireless Personal Area Network is developed using wireless technologies such as WiFi and Bluetooth.",
+image: ""
+},
+32: {
+text: "A Metropolitan Area Network (MAN) is a network that covers a larger geographic area by interconnecting different LANs.",
+image: ""
+},
+33: {
+text: "A Wide Area Network (WAN) extends over a large geographical area such as states or countries. The Internet is one of the biggest WANs in the world.",
+image: ""
+},
+34: {
+text: "An internetwork is defined as two or more computer networks (LANs or WANs) connected using devices and configured by a local addressing scheme. This process is known as internetworking.",
+image: ""
+},
+35: {
+text: "Internetworking uses the Internet Protocol (IP).",
+image: ""
+},
+36: {
+text: "The reference model used for internetworking is OSI (Open System Interconnection).",
+image: ""
+},
+37: {
+text: "An extranet is a communication network based on internet protocols such as TCP/IP, for communication with external users.",
+image: ""
+},
+38: {
+text: "An intranet is a private network based on internet protocols such as TCP/IP for internal users.",
+image: ""
 }
-
 
 
 
